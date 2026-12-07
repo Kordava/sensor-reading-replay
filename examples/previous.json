@@ -1,0 +1,9 @@
+{
+  "parser_version": "legacy-v1",
+  "archive_sha256": "de5a1a858c8d3f0ee881ea119d240d77c618c581269fa90541f0e023274eb51d",
+  "readings": [
+    {"id": "S-02", "temperature_c": "5.0"},
+    {"id": "S-03", "error": "invalid_reading"},
+    {"id": "S-01", "temperature_c": "42.0"}
+  ]
+}

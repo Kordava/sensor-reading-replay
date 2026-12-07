@@ -1,0 +1,5 @@
+[
+  {"id": "S-01", "encoding": "tenths_celsius", "value": 42},
+  {"id": "S-02", "encoding": "celsius", "value": 5},
+  {"id": "S-03", "encoding": "tenths_celsius", "value": "offline"}
+]

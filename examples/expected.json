@@ -1,0 +1,36 @@
+{
+  "previous_parser": "legacy-v1",
+  "replay_parser": "corrected-v2",
+  "readings": [
+    {
+      "id": "S-01",
+      "status": "changed",
+      "previous": {
+        "temperature_c": "42.0"
+      },
+      "replayed": {
+        "temperature_c": "4.2"
+      }
+    },
+    {
+      "id": "S-02",
+      "status": "unchanged",
+      "previous": {
+        "temperature_c": "5.0"
+      },
+      "replayed": {
+        "temperature_c": "5.0"
+      }
+    },
+    {
+      "id": "S-03",
+      "status": "error",
+      "previous": {
+        "error": "invalid_reading"
+      },
+      "replayed": {
+        "error": "value_must_be_an_integer"
+      }
+    }
+  ]
+}
